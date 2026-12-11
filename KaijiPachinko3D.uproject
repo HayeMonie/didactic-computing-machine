@@ -1,0 +1,20 @@
+﻿{
+    "FileVersion": 3,
+    "EngineAssociation": "5.9",
+    "Category": "Games",
+    "Description": "赌博默示录风格 · 3D立式多层大弹珠机 (The Bog)",
+    "DisableEnginePluginsByDefault": true,
+    "Modules": [
+        {
+            "Name": "KaijiPachinko3D",
+            "Type": "Runtime",
+            "LoadingPhase": "Default"
+        }
+    ],
+    "Plugins": [
+        { "Name": "Cascade", "Enabled": true },
+        { "Name": "ACLPlugin", "Enabled": true },
+        { "Name": "ProceduralMeshComponent", "Enabled": true }
+    ],
+    "TargetPlatforms": [ "Windows" ]
+}
